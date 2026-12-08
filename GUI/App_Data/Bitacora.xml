@@ -56,4 +56,9 @@
     <Accion>elimino un usuario</Accion>
     <Tipo>baja</Tipo>
   </Evento>
+  <Evento Id="12" Fecha="2026-12-08 14:15:55">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
 </Bitacora>
