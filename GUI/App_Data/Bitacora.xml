@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="../Estilos/Bitacora.xsl"?>
+<Bitacora sistema="PetShop">
+  <Evento Id="1" Fecha="2026-11-11 20:27:58">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="2" Fecha="2026-11-11 20:30:52">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="3" Fecha="2026-11-11 20:31:33">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="4" Fecha="2026-11-11 20:35:06">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="5" Fecha="2026-11-11 20:39:33">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="6" Fecha="2026-11-11 20:42:41">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="7" Fecha="2026-11-11 20:44:14">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="8" Fecha="2026-11-11 20:55:38">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="9" Fecha="2026-11-11 21:02:11">
+    <Usuario>barbie</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="10" Fecha="2026-11-11 21:04:40">
+    <Usuario>axel</Usuario>
+    <Accion>ingresó al sistema</Accion>
+    <Tipo>login</Tipo>
+  </Evento>
+  <Evento Id="11" Fecha="2026-11-11 21:04:48">
+    <Usuario>el administrador</Usuario>
+    <Accion>elimino un usuario</Accion>
+    <Tipo>baja</Tipo>
+  </Evento>
+</Bitacora>

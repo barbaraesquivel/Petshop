@@ -1,0 +1,128 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-panel {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    flex-direction: row; /* Asegura el orden normal de izquierda a derecha */
+}
+
+    .header-panel h1 {
+        margin: 0;
+        font-size: 24px;
+    }
+
+/* El container sí va centrado y con ancho máximo, separado del header */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #2c3e50;
+    margin-top: 0;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #555;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.seccion-panel {
+    margin-bottom: 30px;
+}
+
+/* Botones estandarizados */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    transition: background-color 0.2s, transform 0.1s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+    .btn:active {
+        transform: translateY(1px);
+    }
+
+.btn-volver {
+    background-color: #7f8c8d;
+}
+
+    .btn-volver:hover {
+        background-color: #707b7c;
+    }
+
+.btn-primary-custom {
+    background-color: #3498db;
+}
+
+    .btn-primary-custom:hover {
+        background-color: #2980b9;
+    }
+
+.btn-danger-custom {
+    background-color: #e74c3c;
+    font-size: 0.9rem;
+    padding: 8px 14px;
+}
+
+    .btn-danger-custom:hover {
+        background-color: #c0392b;
+    }
+
+/* Tabla de Backups */
+.tabla-backups {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+    .tabla-backups th, .tabla-backups td {
+        padding: 12px 15px;
+        text-align: left;
+        border-bottom: 1px solid #ecf0f1;
+    }
+
+    .tabla-backups th {
+        background-color: #34495e;
+        color: white;
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .tabla-backups td {
+        font-size: 14px;
+    }
+
+    .tabla-backups tr:hover {
+        background-color: #f8f9fa;
+    }
+
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 30px 0;
+}

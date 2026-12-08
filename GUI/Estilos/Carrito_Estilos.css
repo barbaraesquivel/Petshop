@@ -1,0 +1,143 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/* Estilos de la tabla del carrito */
+.tabla-carrito {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabla-carrito th, .tabla-carrito td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-carrito th {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+.total-container {
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+/* Botones */
+.acciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-seguir {
+    background-color: #7f8c8d;
+    color: white;
+}
+
+    .btn-seguir:hover {
+        background-color: #95a5a6;
+    }
+
+.btn-confirmar {
+    background-color: #27ae60;
+    color: white;
+}
+
+    .btn-confirmar:hover {
+        background-color: #219653;
+    }
+
+.btn-eliminar {
+    background-color: #c0392b;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.mensaje {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.text-danger {
+    color: #c0392b;
+}
+
+.text-success {
+    color: #27ae60;
+}
+
+.carrito-vacio {
+    text-align: center;
+    padding: 40px;
+    color: #7f8c8d;
+}
+
+.estado-servicio {
+    display: block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.estado-ok {
+    background-color: #eafaf1;
+    color: #1e8449;
+    border: 1px solid #a9dfbf;
+}
+
+.estado-alerta {
+    background-color: #fef5e7;
+    color: #a04000;
+    border: 1px solid #f5cba7;
+}

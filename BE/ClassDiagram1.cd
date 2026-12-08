@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BE.USUARIO" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQACAAAAACAAAACgAAAAgAAAAAAIAAAyAAAAEgECAgI=</HashCode>
+      <FileName>USUARIO.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="BE.PERMISO" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAAAEAAAAAAAAAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>PERMISO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.PRODUCTO">
+    <Position X="4.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQACBAAAAAAAAACAAAAAgAIQAAACEAAAAAAAAQECAgU=</HashCode>
+      <FileName>PRODUCTO.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="BE.CARRITO">
+    <Position X="8.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAEAAAAAACAAAAAgAAAAAAAQAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>CARRITO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BE.PEDIDO">
+    <Position X="10" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQACCAAAAQAACBEAAAiQAAAAgAAAAAAAAAAAAAECAgg=</HashCode>
+      <FileName>PEDIDO.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="BE.ITEM_CARRITO">
+    <Position X="6.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAEAAABEAAAAQAAAACAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ITEM_CARRITO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="BE.IVerificarDigitos">
+    <Position X="1.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAECAAA=</HashCode>
+      <FileName>IVerificarDigitos.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="BE.TipoProducto">
+    <Position X="1.75" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAAAAAAACBAAAAAAAAAAAAAAAAAUAAAAAAE=</HashCode>
+      <FileName>TipoProducto.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

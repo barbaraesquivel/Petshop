@@ -1,0 +1,164 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.layout-abm {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.col-tabla {
+    flex: 2;
+    min-width: 300px;
+}
+
+.col-form {
+    flex: 1;
+    min-width: 280px;
+    background: #fdfdfd;
+    border: 1px solid #bdc3c7;
+    padding: 20px;
+    border-radius: 5px;
+    height: fit-content;
+}
+
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.tabla-productos th, .tabla-productos td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.tabla-productos th {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-editar {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-guardar {
+    background-color: #27ae60;
+    color: white;
+    width: 100%;
+}
+
+.btn-cancelar {
+    background-color: #7f8c8d;
+    color: white;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.btn-volver {
+    background-color: #7f8c8d;
+    color: white;
+}
+
+.mensaje {
+    margin-bottom: 15px;
+    font-weight: bold;
+    display: block;
+}
+
+/* Fila resaltada en naranja suave cuando hay stock bajo */
+.fila-alerta-stock {
+    background-color: #fff3cd !important;
+    color: #856404;
+}
+
+/* Botón verde para acciones positivas / altas */
+.btn-success {
+    background-color: #27ae60;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #219653;
+}
+
+/* Alerta global de stock bajo arriba de la tabla */
+.mensaje-alerta-global {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px 15px;
+    border: 1px solid #ffeeba;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
